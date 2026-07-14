@@ -1,0 +1,2 @@
+import { PublicEmptyPage } from "@/components/public-empty-page";
+export default function CoursesPage(){return <PublicEmptyPage eyebrow="GeraMedic Academy" title="Навчання для фахівців" description="Практичні курси команди GeraMedic у спокійному професійному форматі." note="Фотографії двох напрямків отримано, але ціни, програми, дати, викладачі, локації та кількість місць не підтверджені. Запис не відкрито."/>}

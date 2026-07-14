@@ -1,34 +1,19 @@
 import Link from "next/link";
 
+import { PageShell } from "@/components/store-shell";
+
 export default function Home() {
   return (
-    <main className="flex min-h-screen items-center bg-[radial-gradient(circle_at_top_left,#f1e8db_0,transparent_42%)] px-6 py-20">
-      <section className="mx-auto w-full max-w-5xl rounded-[2rem] border border-stone-200 bg-[rgba(255,253,249,0.92)] p-8 shadow-[0_24px_80px_rgba(73,56,38,0.10)] sm:p-14">
-        <p className="mb-8 text-xs font-semibold uppercase tracking-[0.24em] text-[#9a7146]">
-          GeraMedic · Shop foundation
-        </p>
-        <h1 className="max-w-3xl font-serif text-5xl leading-[1.02] text-[#27231f] sm:text-7xl">
-          Професійний догляд, спроєктований безпечно.
-        </h1>
-        <p className="mt-7 max-w-2xl text-base leading-7 text-stone-600 sm:text-lg">
-          Каталог готується до перевірки власницею. Неповні товари, набори та курси не
-          публікуються й залишаються у статусі NEEDS_REVIEW.
-        </p>
-        <div className="mt-10 flex flex-wrap gap-3">
-          <span className="rounded-full border border-stone-200 bg-white px-4 py-2 text-sm text-stone-700">
-            Sandbox payments only
-          </span>
-          <span className="rounded-full border border-stone-200 bg-white px-4 py-2 text-sm text-stone-700">
-            Server-side pricing
-          </span>
-          <Link
-            className="rounded-full bg-[#9a7146] px-5 py-2 text-sm font-semibold text-white outline-offset-4 hover:bg-[#7f5b38] focus-visible:outline-2 focus-visible:outline-[#9a7146]"
-            href="/api/health"
-          >
-            Health check
-          </Link>
-        </div>
-      </section>
-    </main>
+    <PageShell><main>
+      <section className="hero"><div className="shell hero-grid">
+        <div className="hero-copy"><p className="eyebrow">GeraMedic · professional home care</p><h1>Догляд, що починається з уважного вибору.</h1><p className="lede">Професійні формули та продумані комплекси для щоденного ритуалу. Кожна позиція з’явиться у продажу лише після перевірки документів і наявності.</p><div className="flex flex-wrap gap-3"><Link className="button primary" href="/catalog">Переглянути каталог</Link><Link className="button secondary" href="/courses">Навчання GeraMedic</Link></div></div>
+        <div className="hero-art" aria-label="Каталог готується до запуску"><div className="hero-orbit orbit-one" /><div className="hero-orbit orbit-two" /><div className="bottle bottle-one"><span>GERA</span><b>MEDIC</b></div><div className="bottle bottle-two"><span>GERA</span><b>MEDIC</b></div><p>verified care<br /><strong>coming soon</strong></p></div>
+      </div></section>
+      <section className="section shell"><div className="section-heading"><div><p className="eyebrow">Категорії</p><h2>Ваш ритуал догляду</h2></div><Link href="/catalog">Увесь каталог →</Link></div><div className="category-grid">
+        {[["01","Очищення","М’який початок щоденного ритуалу"],["02","Активний догляд","Сироватки та флюїди"],["03","Креми","Підтримка і відновлення"],["04","Захист","Щоденний завершальний крок"]].map(([number,title,description]) => <Link className="category-card" href="/catalog" key={number}><span>{number}</span><h3>{title}</h3><p>{description}</p><b>Переглянути →</b></Link>)}
+      </div></section>
+      <section className="editorial"><div className="shell editorial-grid"><div className="editorial-art"><span>G</span></div><div><p className="eyebrow">Підхід GeraMedic</p><h2>Менше випадкових засобів. Більше системності.</h2><p>Ми готуємо каталог так, щоб ціни, склад наборів, рекомендації та обмеження були прозорими. Непідтверджені твердження не публікуються.</p><Link className="text-link" href="/sets">Дізнатися про комплекси →</Link></div></div></section>
+      <section className="section shell launch-panel"><p className="eyebrow">Каталог на перевірці</p><h2>Першими дізнайтеся про відкриття</h2><p>Поки команда уточнює об’єми, залишки та документи, оформлення замовлень вимкнено. Жодних production-платежів не підключено.</p><div className="status-pills"><span>8 позицій на перевірці</span><span>4 підтверджені набори</span><span>mock / sandbox only</span></div></section>
+    </main></PageShell>
   );
 }

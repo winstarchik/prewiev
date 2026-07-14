@@ -1,0 +1,2 @@
+import { PublicEmptyPage } from "@/components/public-empty-page";
+export default function SetsPage(){return <PublicEmptyPage eyebrow="Комплекси" title="Системний догляд" description="Продумані поєднання засобів для послідовного домашнього ритуалу." note="Склад і ціни чотирьох наборів підтверджено власницею, але правила залишків, фото й описи ще потребують перевірки. До цього моменту продаж вимкнено."/>}
