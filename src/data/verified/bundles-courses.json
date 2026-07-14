@@ -1,0 +1,236 @@
+{
+  "bundles": [
+    {
+      "name": "Чиста шкіра",
+      "slug": "chysta-shkira",
+      "status": "NEEDS_REVIEW",
+      "discount_percent": 20,
+      "base_price_uah": 4300,
+      "base_price_minor": 430000,
+      "final_price_uah": 3440,
+      "final_price_minor": 344000,
+      "savings_uah": 860,
+      "savings_minor": 86000,
+      "currency": "UAH",
+      "included_products": [
+        {
+          "product_id": 1,
+          "quantity": 1,
+          "unit_price_uah": 1000
+        },
+        {
+          "product_id": 2,
+          "quantity": 1,
+          "unit_price_uah": 900
+        },
+        {
+          "option_group": "Крем на вибір",
+          "required": true,
+          "choose": 1,
+          "options": [
+            {
+              "product_id": 7,
+              "quantity": 1,
+              "unit_price_uah": 1200
+            },
+            {
+              "product_id": 5,
+              "quantity": 1,
+              "unit_price_uah": 1200
+            }
+          ]
+        },
+        {
+          "product_id": 9,
+          "quantity": 1,
+          "unit_price_uah": 1200
+        }
+      ],
+      "price_status": "OWNER_CONFIRMED",
+      "composition_status": "OWNER_CONFIRMED",
+      "missing_fields": [
+        "stock_rule",
+        "photo",
+        "description"
+      ]
+    },
+    {
+      "name": "Комплекс «Омолодження»",
+      "slug": "kompleks-omolodzhennia",
+      "status": "NEEDS_REVIEW",
+      "discount_percent": 20,
+      "base_price_uah": 5000,
+      "base_price_minor": 500000,
+      "final_price_uah": 4000,
+      "final_price_minor": 400000,
+      "savings_uah": 1000,
+      "savings_minor": 100000,
+      "currency": "UAH",
+      "included_products": [
+        {
+          "product_id": 1,
+          "quantity": 1,
+          "unit_price_uah": 1000
+        },
+        {
+          "product_id": 4,
+          "quantity": 1,
+          "unit_price_uah": 1400
+        },
+        {
+          "product_id": 9,
+          "quantity": 1,
+          "unit_price_uah": 1200
+        },
+        {
+          "product_id": 8,
+          "quantity": 1,
+          "unit_price_uah": 1400
+        }
+      ],
+      "price_status": "OWNER_CONFIRMED",
+      "composition_status": "OWNER_CONFIRMED",
+      "missing_fields": [
+        "stock_rule",
+        "photo",
+        "description"
+      ]
+    },
+    {
+      "name": "Корекція без ретинолу",
+      "slug": "korektsiia-bez-retynolu",
+      "status": "NEEDS_REVIEW",
+      "discount_percent": 20,
+      "base_price_uah": 4300,
+      "base_price_minor": 430000,
+      "final_price_uah": 3440,
+      "final_price_minor": 344000,
+      "savings_uah": 860,
+      "savings_minor": 86000,
+      "currency": "UAH",
+      "included_products": [
+        {
+          "product_id": 1,
+          "quantity": 1,
+          "unit_price_uah": 1000
+        },
+        {
+          "product_id": 2,
+          "quantity": 1,
+          "unit_price_uah": 900
+        },
+        {
+          "product_id": 3,
+          "quantity": 1,
+          "unit_price_uah": 1200
+        },
+        {
+          "product_id": 9,
+          "quantity": 1,
+          "unit_price_uah": 1200
+        }
+      ],
+      "price_status": "OWNER_CONFIRMED",
+      "composition_status": "OWNER_CONFIRMED",
+      "missing_fields": [
+        "stock_rule",
+        "photo",
+        "description"
+      ]
+    },
+    {
+      "name": "Реабілітація",
+      "aliases": [
+        "Комплекс реабілітація",
+        "Комплекс «Реабілітація»"
+      ],
+      "slug": "reabilitatsiia",
+      "status": "NEEDS_REVIEW",
+      "discount_percent": 20,
+      "base_price_uah": 3400,
+      "base_price_minor": 340000,
+      "final_price_uah": 2720,
+      "final_price_minor": 272000,
+      "savings_uah": 680,
+      "savings_minor": 68000,
+      "currency": "UAH",
+      "included_products": [
+        {
+          "product_id": 1,
+          "quantity": 1,
+          "unit_price_uah": 1000
+        },
+        {
+          "product_id": 7,
+          "quantity": 1,
+          "unit_price_uah": 1200
+        },
+        {
+          "product_id": 9,
+          "quantity": 1,
+          "unit_price_uah": 1200
+        }
+      ],
+      "price_status": "OWNER_CONFIRMED",
+      "composition_status": "OWNER_CONFIRMED",
+      "missing_fields": [
+        "stock_rule",
+        "photo",
+        "description"
+      ]
+    }
+  ],
+  "gift_certificate": {
+    "name": "Подарунковий сертифікат GeraMedic",
+    "status": "NEEDS_REVIEW",
+    "image": "photos/brand/gift_bag_geramedic.jpg",
+    "missing_fields": [
+      "denominations",
+      "custom_amount_allowed",
+      "validity_period",
+      "partial_use_allowed",
+      "delivery_format",
+      "terms"
+    ]
+  },
+  "courses": [
+    {
+      "name": "Базова косметологія + практичні заняття",
+      "status": "NEEDS_REVIEW",
+      "primary_image": "photos/courses/base_cosmetology_primary.jpg",
+      "additional_images": [
+        "photos/courses/base_cosmetology_secondary.jpg",
+        "photos/courses/base_cosmetology_wide.jpg"
+      ],
+      "missing_fields": [
+        "price",
+        "program",
+        "duration",
+        "dates",
+        "location",
+        "teacher",
+        "number_of_places",
+        "included_materials",
+        "certificate",
+        "refund_policy"
+      ]
+    },
+    {
+      "name": "Курс апаратних масажних технік",
+      "status": "NEEDS_REVIEW",
+      "primary_image": "photos/courses/apparatus_massage_course.jpg",
+      "missing_fields": [
+        "price",
+        "program",
+        "duration",
+        "dates",
+        "location",
+        "teacher",
+        "number_of_places",
+        "equipment",
+        "certificate",
+        "refund_policy"
+      ]
+    }
+  ]
+}
