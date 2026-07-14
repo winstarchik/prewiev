@@ -98,3 +98,16 @@ export class SandboxPaymentAdapter implements PaymentProvider {
   }
 }
 
+export class WebhookEventLedger {
+  readonly #events = new Map<string, string>();
+
+  record(provider: string, eventId: string, payloadDigest: string): "ACCEPTED" | "DUPLICATE" {
+    const key = `${provider}:${eventId}`;
+    const previous = this.#events.get(key);
+    if (previous === payloadDigest) return "DUPLICATE";
+    if (previous !== undefined) throw new Error("WEBHOOK_EVENT_PAYLOAD_CONFLICT");
+    this.#events.set(key, payloadDigest);
+    return "ACCEPTED";
+  }
+}
+

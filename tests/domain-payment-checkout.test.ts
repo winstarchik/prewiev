@@ -7,7 +7,7 @@ import {
   type CheckoutRepository,
   type SellableProduct,
 } from "@/domain/checkout";
-import { MockPaymentProvider, SandboxPaymentAdapter } from "@/domain/payment";
+import { MockPaymentProvider, SandboxPaymentAdapter, WebhookEventLedger } from "@/domain/payment";
 
 const secret = "test-only-secret-value";
 
@@ -40,6 +40,15 @@ describe("payment adapters", () => {
   it("never silently enables an unconfigured real provider", async () => {
     const provider = new SandboxPaymentAdapter("MONOBANK");
     await expect(provider.createPayment()).rejects.toThrow("MONOBANK_SANDBOX_NOT_CONFIGURED");
+  });
+
+  it("deduplicates webhook event IDs and rejects conflicting replay payloads", () => {
+    const ledger = new WebhookEventLedger();
+    expect(ledger.record("mock", "evt_1", "sha256-a")).toBe("ACCEPTED");
+    expect(ledger.record("mock", "evt_1", "sha256-a")).toBe("DUPLICATE");
+    expect(() => ledger.record("mock", "evt_1", "sha256-b")).toThrow(
+      "WEBHOOK_EVENT_PAYLOAD_CONFLICT",
+    );
   });
 });
 
