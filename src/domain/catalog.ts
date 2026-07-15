@@ -43,13 +43,21 @@ export type PublicProduct = Readonly<{
   aroma: string | null;
 }>;
 
+function mayShowPreviewCatalog(): boolean {
+  return process.env.VERCEL_ENV === "preview" && process.env.PREVIEW_CATALOG_VISIBLE === "true";
+}
+
+export function productImageUrl(image: string): string {
+  return `/products/${image.split("/").at(-1) ?? ""}`;
+}
+
 export function getAdminCatalogEvidence(): readonly VerifiedProduct[] {
   return verifiedProducts;
 }
 
 export function getPublicProducts(): readonly PublicProduct[] {
   return verifiedProducts
-    .filter((product) => product.status === "PUBLISHED")
+    .filter((product) => product.status === "PUBLISHED" || mayShowPreviewCatalog())
     .map((product) => ({
       id: product.catalog_id,
       name: product.name,
