@@ -44,7 +44,9 @@ export type PublicProduct = Readonly<{
 }>;
 
 function mayShowPreviewCatalog(): boolean {
-  return process.env.VERCEL_ENV === "preview" && process.env.PREVIEW_CATALOG_VISIBLE === "true";
+  // This value is configured in Vercel for Preview only. Do not set it in
+  // Production: the default remains a fully hidden review catalog.
+  return process.env.PREVIEW_CATALOG_VISIBLE === "true";
 }
 
 export function productImageUrl(image: string): string {
