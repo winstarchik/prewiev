@@ -44,7 +44,8 @@ const internalMarkers = [
   "mock/sandbox",
 ];
 
-const products = JSON.parse(await readFile(path.join(root, "src", "data", "verified", "products.json"), "utf8"));
+const catalog = JSON.parse(await readFile(path.join(root, "src", "data", "verified", "catalog_master_v4.json"), "utf8"));
+const products = catalog.products;
 const unpublishedSlugs = products.filter((product) => product.status !== "PUBLISHED").map((product) => product.slug);
 const textClientFiles = clientFiles.filter((file) => /\.(?:js|css|json|html|txt)$/i.test(file));
 

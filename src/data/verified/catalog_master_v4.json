@@ -1,0 +1,760 @@
+{
+  "version": "4.0",
+  "brand": "GeraMedic",
+  "currency": "UAH",
+  "public_status": "DO_NOT_PUBLISH_UNTIL_OWNER_APPROVAL",
+  "products": [
+    {
+      "catalog_id": 1,
+      "legacy_number": 1,
+      "name": "Ніжна пінка для вмивання GeraMedic",
+      "slug": "nizhna-pinka-dlia-vmyvannia-pha",
+      "category": "Очищення",
+      "type": "PHYSICAL",
+      "status": "NEEDS_REVIEW",
+      "price_uah": 1000,
+      "price_minor": 100000,
+      "volume_ml": 150,
+      "image": "images/products/01_nizhna_pinka_pha_150ml.jpg",
+      "short_description": "Ніжна пінка з PHA та Д-пантенолом для щоденного очищення обличчя й шиї від забруднень, себуму та залишків макіяжу.",
+      "clean_description": "М’яко очищає шкіру, допомагає підтримувати відчуття свіжості та комфорту. За наданим описом Д-пантенол заспокоює шкіру, а PHA-кислоти сприяють делікатному оновленню її поверхні.",
+      "active_ingredients": [
+        "Д-пантенол",
+        "PHA-кислоти"
+      ],
+      "usage": "Використовувати двічі на день — вранці та ввечері. Нанести на вологу шкіру обличчя й шиї, м’яко помасажувати та змити водою.",
+      "warnings": [
+        "Тільки для зовнішнього застосування",
+        "Уникати потрапляння в очі"
+      ],
+      "missing_fields": [
+        "stock",
+        "sku",
+        "full_inci",
+        "manufacturer_documents"
+      ],
+      "review_flags": [
+        "MEDICAL_CONTENT_REVIEW",
+        "ANTIBACTERIAL_CLAIM_REQUIRES_PROOF",
+        "REGENERATION_CLAIM_REQUIRES_PROOF"
+      ],
+      "brand": "GeraMedic",
+      "aroma": null,
+      "aroma_display": false,
+      "aroma_review_status": "NEEDS_REVIEW",
+      "admin_editable_fields": [
+        "name",
+        "short_description",
+        "clean_description",
+        "active_ingredients",
+        "usage",
+        "warnings",
+        "price_uah",
+        "volume_ml",
+        "stock",
+        "images",
+        "main_image",
+        "category",
+        "aroma",
+        "seo_title",
+        "seo_description"
+      ]
+    },
+    {
+      "catalog_id": 2,
+      "legacy_number": 2,
+      "name": "Тонік ексфоліант-дезінкрустант GeraMedic",
+      "slug": "tonik-eksfoliant-dezinkrustant-aha-pha",
+      "category": "Тонізація та ексфоліація",
+      "type": "PHYSICAL",
+      "status": "NEEDS_REVIEW",
+      "price_uah": 900,
+      "price_minor": 90000,
+      "volume_ml": 100,
+      "image": "images/products/02_tonik_eksfoliant_100ml.jpg",
+      "short_description": "Відлущувальний та очищувальний лосьйон для підтримання pH-балансу й матового вигляду шкіри.",
+      "clean_description": "Багатофункціональний тонік-ексфоліант для поступового очищення та оновлення поверхні шкіри. За наданим описом рекомендований для шкіри, схильної до себореї або надмірної кератинізації.",
+      "active_ingredients": [
+        "AHA-кислоти",
+        "PHA-кислоти"
+      ],
+      "usage": "Перший тиждень наносити на змочений водою ватний диск. Надалі наносити на сухий ватний диск. Обробляти обличчя, шию та декольте делікатними рухами знизу вгору.",
+      "warnings": [
+        "Не використовувати дітям до 3 років",
+        "Не наносити на пошкоджену або подразнену шкіру",
+        "Не поєднувати із засобами, що містять ретиноєву кислоту",
+        "Уникати сонячного проміння безпосередньо після застосування",
+        "Уникати контакту з очима та зоною навколо очей",
+        "Тільки для зовнішнього застосування"
+      ],
+      "missing_fields": [
+        "stock",
+        "sku",
+        "full_inci",
+        "manufacturer_documents"
+      ],
+      "review_flags": [
+        "MEDICAL_CONTENT_REVIEW",
+        "WARNINGS_CONFIRMATION_REQUIRED"
+      ],
+      "brand": "GeraMedic",
+      "aroma": null,
+      "aroma_display": false,
+      "aroma_review_status": "NEEDS_REVIEW",
+      "admin_editable_fields": [
+        "name",
+        "short_description",
+        "clean_description",
+        "active_ingredients",
+        "usage",
+        "warnings",
+        "price_uah",
+        "volume_ml",
+        "stock",
+        "images",
+        "main_image",
+        "category",
+        "aroma",
+        "seo_title",
+        "seo_description"
+      ]
+    },
+    {
+      "catalog_id": 3,
+      "legacy_number": 3,
+      "name": "Флюїд бакучіол GeraMedic",
+      "slug": "fliuid-bakuchiol-30ml",
+      "category": "Сироватки та флюїди",
+      "type": "PHYSICAL",
+      "status": "NEEDS_REVIEW",
+      "price_uah": 1200,
+      "price_minor": 120000,
+      "volume_ml": 30,
+      "image": "images/products/03_fliuid_bakuchiol_30ml.jpg",
+      "short_description": "Легкий флюїд із бакучіолом для догляду за тоном, текстурою та рівнем зволоження шкіри.",
+      "clean_description": "Формула з бакучіолом, скваланом, олією обліпихи, бісабололом, пантенолом та іншими доглядовими компонентами. Призначений для щоденного використання самостійно або під крем.",
+      "active_ingredients": [
+        "Bakuchiol",
+        "Squalane",
+        "Sea Buckthorn Oil",
+        "Bisabolol",
+        "Пантенол",
+        "Гліцерин",
+        "Sage Extract",
+        "Tocopheryl Acetate",
+        "Inulin",
+        "Alpha-Glucan Oligosaccharide"
+      ],
+      "usage": "Наносити невелику кількість на очищену шкіру обличчя та шиї. Розподілити легкими масажними рухами до повного вбирання. Використовувати вранці та ввечері самостійно або під крем.",
+      "warnings": [
+        "Твердження щодо застосування під час вагітності та лактації потребує підтвердження виробником або профільним спеціалістом"
+      ],
+      "missing_fields": [
+        "stock",
+        "sku",
+        "full_inci",
+        "manufacturer_documents"
+      ],
+      "review_flags": [
+        "MEDICAL_CONTENT_REVIEW",
+        "PREGNANCY_CLAIM_REQUIRES_PROOF",
+        "ROSACEA_CLAIM_REQUIRES_PROOF",
+        "COURSE_DURATION_CLAIM_REVIEW"
+      ],
+      "brand": "GeraMedic",
+      "aroma": null,
+      "aroma_display": false,
+      "aroma_review_status": "NEEDS_REVIEW",
+      "admin_editable_fields": [
+        "name",
+        "short_description",
+        "clean_description",
+        "active_ingredients",
+        "usage",
+        "warnings",
+        "price_uah",
+        "volume_ml",
+        "stock",
+        "images",
+        "main_image",
+        "category",
+        "aroma",
+        "seo_title",
+        "seo_description"
+      ]
+    },
+    {
+      "catalog_id": 4,
+      "legacy_number": 4,
+      "name": "Сироватка GeraMedic з ботокс-ефектом",
+      "slug": "syrovatka-z-botoks-efektom-30ml",
+      "category": "Сироватки та флюїди",
+      "type": "PHYSICAL",
+      "status": "NEEDS_REVIEW",
+      "price_uah": 1400,
+      "price_minor": 140000,
+      "volume_ml": 30,
+      "image": "images/products/04_syrovatka_botoks_efekt_30ml.jpg",
+      "short_description": "Пептидна сироватка з аргіреліном для догляду за шкірою з мімічними зморшками.",
+      "clean_description": "Містить Acetyl Hexapeptide-8, Palmitoyl-пептиди, сквалан, пантенол, гліцерин, екстракт арніки, вітамін Е та лаванду. За наданим описом допомагає підтримувати гладкість, пружність і зволоженість шкіри.",
+      "active_ingredients": [
+        "Acetyl Hexapeptide-8",
+        "Palmitoyl Oligopeptide",
+        "Palmitoyl Tetrapeptide-7",
+        "Squalane",
+        "Пантенол",
+        "Гліцерин",
+        "Arnica Montana Extract",
+        "Tocopheryl Acetate",
+        "Лаванда"
+      ],
+      "usage": "Наносити кілька крапель на очищену шкіру обличчя та шиї. Розподілити легкими масажними рухами до повного вбирання. Використовувати вранці та ввечері перед кремом.",
+      "warnings": [],
+      "missing_fields": [
+        "stock",
+        "sku",
+        "full_inci",
+        "manufacturer_documents"
+      ],
+      "review_flags": [
+        "MEDICAL_CONTENT_REVIEW",
+        "BOTOX_EFFECT_WORDING_REVIEW",
+        "BOTULINUM_THERAPY_CLAIM_REQUIRES_PROOF"
+      ],
+      "brand": "GeraMedic",
+      "aroma": null,
+      "aroma_display": false,
+      "aroma_review_status": "NEEDS_REVIEW",
+      "admin_editable_fields": [
+        "name",
+        "short_description",
+        "clean_description",
+        "active_ingredients",
+        "usage",
+        "warnings",
+        "price_uah",
+        "volume_ml",
+        "stock",
+        "images",
+        "main_image",
+        "category",
+        "aroma",
+        "seo_title",
+        "seo_description"
+      ]
+    },
+    {
+      "catalog_id": 5,
+      "legacy_number": 5,
+      "name": "Активний крем із ніацинамідом 10% GeraMedic",
+      "slug": "aktyvnyi-krem-niatsynamid-10-50ml",
+      "category": "Креми для обличчя",
+      "type": "PHYSICAL",
+      "status": "NEEDS_REVIEW",
+      "price_uah": 1200,
+      "price_minor": 120000,
+      "volume_ml": 50,
+      "image": "images/products/05_krem_niatsynamid_10_50ml.jpg",
+      "short_description": "Крем із ніацинамідом 10% для догляду за жирною, комбінованою та проблемною шкірою.",
+      "clean_description": "Формула з ніацинамідом 10%, ферментами, пантенолом, гліцерином, скваланом, легкими емолентами, евкаліптовою водою та екстрактом ламінарії. Призначений для вечірнього догляду.",
+      "active_ingredients": [
+        "Ніацинамід 10%",
+        "Природні ферменти",
+        "Пантенол",
+        "Гліцерин",
+        "Сквалан",
+        "Caprylic/Capric Triglyceride",
+        "Dicaprylyl Carbonate",
+        "Евкаліптова вода",
+        "Екстракт ламінарії"
+      ],
+      "usage": "Наносити ввечері на очищену шкіру обличчя, уникаючи зони навколо очей. У денному догляді використовувати сонцезахисний засіб.",
+      "warnings": [
+        "Уникати зони навколо очей",
+        "Заява про результат через 4 тижні потребує підтвердження"
+      ],
+      "missing_fields": [
+        "stock",
+        "sku",
+        "full_inci",
+        "manufacturer_documents"
+      ],
+      "review_flags": [
+        "MEDICAL_CONTENT_REVIEW",
+        "ACNE_CLAIMS_REQUIRE_PROOF",
+        "FOUR_WEEK_RESULT_CLAIM_REQUIRES_PROOF",
+        "ANTIBACTERIAL_CLAIM_REQUIRES_PROOF"
+      ],
+      "brand": "GeraMedic",
+      "aroma": null,
+      "aroma_display": false,
+      "aroma_review_status": "NEEDS_REVIEW",
+      "admin_editable_fields": [
+        "name",
+        "short_description",
+        "clean_description",
+        "active_ingredients",
+        "usage",
+        "warnings",
+        "price_uah",
+        "volume_ml",
+        "stock",
+        "images",
+        "main_image",
+        "category",
+        "aroma",
+        "seo_title",
+        "seo_description"
+      ]
+    },
+    {
+      "catalog_id": 6,
+      "legacy_number": 7,
+      "name": "Крем-біорепарант із церамідами GeraMedic",
+      "slug": "krem-bioreparant-tseramidy-50ml",
+      "category": "Креми для обличчя",
+      "type": "PHYSICAL",
+      "status": "NEEDS_REVIEW",
+      "price_uah": 1200,
+      "price_minor": 120000,
+      "volume_ml": 50,
+      "image": "images/products/06_krem_bioreparant_50ml.jpg",
+      "short_description": "Відновлювальний крем із церамідами, центелою та скваланом для підтримання захисного бар’єра шкіри.",
+      "clean_description": "Допомагає підтримувати рівень зволоження та комфорт шкіри. За наданим описом особливо корисний для сухої, пошкодженої або зрілої шкіри та може використовуватися у догляді після салонних процедур.",
+      "active_ingredients": [
+        "Центела азіатська",
+        "Сквалан",
+        "Комплекс церамідів"
+      ],
+      "usage": "Наносити на чисту суху шкіру вранці та ввечері після очищення і тонізації. За наданим текстом не поєднувати одночасно з кислотами та ретиноїдами; удень використовувати SPF.",
+      "warnings": [
+        "У перші 30–60 секунд після нанесення можливе легке пощипування — потребує підтвердження виробником"
+      ],
+      "missing_fields": [
+        "stock",
+        "sku",
+        "full_inci",
+        "manufacturer_documents"
+      ],
+      "review_flags": [
+        "MEDICAL_CONTENT_REVIEW",
+        "POST_PROCEDURE_CLAIM_REQUIRES_PROOF",
+        "COMPATIBILITY_CLAIM_REQUIRES_PROOF"
+      ],
+      "brand": "GeraMedic",
+      "aroma": null,
+      "aroma_display": false,
+      "aroma_review_status": "NEEDS_REVIEW",
+      "admin_editable_fields": [
+        "name",
+        "short_description",
+        "clean_description",
+        "active_ingredients",
+        "usage",
+        "warnings",
+        "price_uah",
+        "volume_ml",
+        "stock",
+        "images",
+        "main_image",
+        "category",
+        "aroma",
+        "seo_title",
+        "seo_description"
+      ]
+    },
+    {
+      "catalog_id": 7,
+      "legacy_number": 8,
+      "name": "Крем для ліфтингу обличчя, шиї та декольте GeraMedic",
+      "slug": "krem-liftynh-oblychchia-shyi-dekolte-50ml",
+      "category": "Креми для шиї та декольте",
+      "type": "PHYSICAL",
+      "status": "NEEDS_REVIEW",
+      "price_uah": 1400,
+      "price_minor": 140000,
+      "volume_ml": 50,
+      "image": "images/products/07_krem_liftynh_shyia_dekolte_50ml.jpg",
+      "short_description": "Крем для догляду за шкірою обличчя, шиї та декольте з пептидами, центелою, кофеїном і вітаміном Е.",
+      "clean_description": "За наданим описом формула спрямована на підтримання пружності, еластичності та більш чіткого вигляду контурів. Для комплексного догляду рекомендовано поєднання із сироваткою з ботокс-ефектом.",
+      "active_ingredients": [
+        "Мультипептидний комплекс",
+        "Екстракт центели",
+        "Інкапсульований кофеїн",
+        "Вітамін Е"
+      ],
+      "usage": "Наносити на чисту суху шкіру шиї, декольте та підборіддя двічі на день легкими масажними рухами.",
+      "warnings": [],
+      "missing_fields": [
+        "stock",
+        "sku",
+        "full_inci",
+        "manufacturer_documents"
+      ],
+      "review_flags": [
+        "MEDICAL_CONTENT_REVIEW",
+        "LIPOLYSIS_CLAIM_REQUIRES_PROOF",
+        "SECOND_CHIN_CLAIM_REQUIRES_PROOF",
+        "LIFTING_CLAIMS_REQUIRE_PROOF"
+      ],
+      "brand": "GeraMedic",
+      "aroma": null,
+      "aroma_display": false,
+      "aroma_review_status": "NEEDS_REVIEW",
+      "admin_editable_fields": [
+        "name",
+        "short_description",
+        "clean_description",
+        "active_ingredients",
+        "usage",
+        "warnings",
+        "price_uah",
+        "volume_ml",
+        "stock",
+        "images",
+        "main_image",
+        "category",
+        "aroma",
+        "seo_title",
+        "seo_description"
+      ]
+    },
+    {
+      "catalog_id": 8,
+      "legacy_number": 9,
+      "name": "Крем SPF 50 ревіталізант GeraMedic",
+      "slug": "krem-spf-50-revitalizant-50ml",
+      "category": "Сонцезахист",
+      "type": "PHYSICAL",
+      "status": "NEEDS_REVIEW",
+      "price_uah": 1200,
+      "price_minor": 120000,
+      "volume_ml": 50,
+      "image": "images/products/08_spf50_revitalizant_50ml.jpg",
+      "short_description": "Щоденний сонцезахисний крем SPF 50 із доглядовими та зволожувальними компонентами.",
+      "clean_description": "За наданим описом крем має легку текстуру, не залишає білих слідів і може використовуватися як база під макіяж. Містить NAD⁺, ферментовані екстракти, ectoin, вітамін Е, пантенол, форми гіалуронової кислоти та зволожувачі.",
+      "active_ingredients": [
+        "NAD⁺",
+        "Saccharomyces/Rice Ferment Filtrate",
+        "Pseudozyma Epicola/Olive Fruit Oil Ferment Filtrate",
+        "Ectoin",
+        "Tocopheryl Acetate",
+        "Panthenol",
+        "Sodium Hyaluronate",
+        "Hydrolyzed Hyaluronic Acid",
+        "Sodium Acetylated Hyaluronate",
+        "Sodium Hyaluronate Crosspolymer",
+        "Lactic Acid",
+        "Glycerin",
+        "Propanediol",
+        "Pentylene Glycol"
+      ],
+      "usage": "Наносити за 15 хвилин до виходу на вулицю. Використовувати щодня. За наданим описом підходить як база під макіяж.",
+      "warnings": [
+        "Захисні заяви мають бути підтверджені протоколами тестування SPF/UVA"
+      ],
+      "missing_fields": [
+        "stock",
+        "sku",
+        "full_inci",
+        "spf_test_report",
+        "uva_test_report",
+        "manufacturer_documents"
+      ],
+      "review_flags": [
+        "MEDICAL_CONTENT_REVIEW",
+        "SPF_TEST_REQUIRED",
+        "UVA_CLAIM_REQUIRES_PROOF",
+        "BLUE_LIGHT_CLAIM_REQUIRES_PROOF",
+        "ROSACEA_CLAIM_REQUIRES_PROOF",
+        "NON_COMEDOGENIC_CLAIM_REQUIRES_PROOF"
+      ],
+      "brand": "GeraMedic",
+      "aroma": "Ніжний аромат",
+      "aroma_display": true,
+      "aroma_review_status": "OWNER_DESCRIPTION_CONFIRMED",
+      "admin_editable_fields": [
+        "name",
+        "short_description",
+        "clean_description",
+        "active_ingredients",
+        "usage",
+        "warnings",
+        "price_uah",
+        "volume_ml",
+        "stock",
+        "images",
+        "main_image",
+        "category",
+        "aroma",
+        "seo_title",
+        "seo_description"
+      ]
+    }
+  ],
+  "bundles": [
+    {
+      "name": "Чиста шкіра",
+      "slug": "chysta-shkira",
+      "status": "NEEDS_REVIEW",
+      "discount_percent": 20,
+      "base_price_uah": 4300,
+      "final_price_uah": 3440,
+      "savings_uah": 860,
+      "items": [
+        {
+          "catalog_id": 1,
+          "quantity": 1
+        },
+        {
+          "catalog_id": 2,
+          "quantity": 1
+        },
+        {
+          "option_group": "Крем на вибір",
+          "choose": 1,
+          "required": true,
+          "options": [
+            {
+              "catalog_id": 6
+            },
+            {
+              "catalog_id": 5
+            }
+          ]
+        },
+        {
+          "catalog_id": 8,
+          "quantity": 1
+        }
+      ],
+      "missing_fields": [
+        "stock_rule",
+        "bundle_photo",
+        "final_owner_approved_description"
+      ]
+    },
+    {
+      "name": "Комплекс «Омолодження»",
+      "slug": "kompleks-omolodzhennia",
+      "status": "NEEDS_REVIEW",
+      "discount_percent": 20,
+      "base_price_uah": 5000,
+      "final_price_uah": 4000,
+      "savings_uah": 1000,
+      "items": [
+        {
+          "catalog_id": 1,
+          "quantity": 1
+        },
+        {
+          "catalog_id": 4,
+          "quantity": 1
+        },
+        {
+          "catalog_id": 8,
+          "quantity": 1
+        },
+        {
+          "catalog_id": 7,
+          "quantity": 1
+        }
+      ],
+      "missing_fields": [
+        "stock_rule",
+        "bundle_photo",
+        "final_owner_approved_description"
+      ]
+    },
+    {
+      "name": "Корекція без ретинолу",
+      "slug": "korektsiia-bez-retynolu",
+      "status": "NEEDS_REVIEW",
+      "discount_percent": 20,
+      "base_price_uah": 4300,
+      "final_price_uah": 3440,
+      "savings_uah": 860,
+      "items": [
+        {
+          "catalog_id": 1,
+          "quantity": 1
+        },
+        {
+          "catalog_id": 2,
+          "quantity": 1
+        },
+        {
+          "catalog_id": 3,
+          "quantity": 1
+        },
+        {
+          "catalog_id": 8,
+          "quantity": 1
+        }
+      ],
+      "missing_fields": [
+        "stock_rule",
+        "bundle_photo",
+        "final_owner_approved_description"
+      ]
+    },
+    {
+      "name": "Реабілітація",
+      "slug": "reabilitatsiia",
+      "status": "NEEDS_REVIEW",
+      "discount_percent": 20,
+      "base_price_uah": 3400,
+      "final_price_uah": 2720,
+      "savings_uah": 680,
+      "items": [
+        {
+          "catalog_id": 1,
+          "quantity": 1
+        },
+        {
+          "catalog_id": 6,
+          "quantity": 1
+        },
+        {
+          "catalog_id": 8,
+          "quantity": 1
+        }
+      ],
+      "missing_fields": [
+        "stock_rule",
+        "bundle_photo",
+        "final_owner_approved_description"
+      ]
+    }
+  ],
+  "courses": [
+    {
+      "name": "Курс базової косметології онлайн + практичні заняття в студії",
+      "slug": "bazova-kosmetolohiia-online-praktyka",
+      "type": "COURSE",
+      "status": "NEEDS_REVIEW",
+      "price_uah": 8500,
+      "theory_duration_hours": 12,
+      "program": [
+        "Чистка обличчя",
+        "Кріомасаж",
+        "Рослинний пілінг",
+        "Кораловий пілінг",
+        "Масаж обличчя",
+        "Дарсонвалізація",
+        "Ультразвукова чистка",
+        "Фонофорез",
+        "Шугаринг",
+        "Міостимуляція та мікротоки",
+        "RF-ліфтинг"
+      ],
+      "certificate_included": true,
+      "images": [
+        "images/courses/base_cosmetology_primary.jpg",
+        "images/courses/base_cosmetology_secondary.jpg",
+        "images/courses/base_cosmetology_wide.jpg"
+      ],
+      "missing_fields": [
+        "dates",
+        "practice_duration",
+        "location",
+        "teacher_confirmation",
+        "number_of_places",
+        "included_materials",
+        "course_terms"
+      ]
+    },
+    {
+      "name": "Курс базової косметології — 12 годин теорії онлайн",
+      "slug": "bazova-kosmetolohiia-12-hodyn-online",
+      "type": "COURSE",
+      "status": "NEEDS_REVIEW",
+      "price_uah": 4500,
+      "theory_duration_hours": 12,
+      "program": [
+        "Вступ у косметологію, історія розвитку та анатомія шкіри",
+        "Основні запити клієнтів косметолога",
+        "Пілінги в косметології",
+        "Акне",
+        "Невідкладні стани в косметології",
+        "Масаж обличчя: протокол, схема та відеоінструкція",
+        "Протоколи атравматичної чистки, трав’яного та коралового пілінгу",
+        "Огляд неабляційних лазерних технологій",
+        "Відеопротоколи чистки обличчя та пілінгів",
+        "Запис конференції: мезотерапія, ліполітики, огляд філерів"
+      ],
+      "certificate_included": true,
+      "images": [
+        "images/courses/base_cosmetology_primary.jpg"
+      ],
+      "missing_fields": [
+        "start_date",
+        "access_period",
+        "teacher_confirmation",
+        "included_materials",
+        "course_terms"
+      ]
+    },
+    {
+      "name": "Навчальний онлайн-курс масажних технологій",
+      "slug": "onlain-kurs-masazhnykh-tekhnolohii",
+      "type": "COURSE",
+      "status": "NEEDS_REVIEW",
+      "price_uah": 3500,
+      "program": [
+        "Стоун-масаж теплими базальтовими каменями для всього тіла",
+        "Класичний косметологічний масаж обличчя та декольте",
+        "Протокол вібраційно-компресійного масажу тіла за типом «ендосфера»",
+        "Пневмокомпресійний лімфодренажний масаж / пресотерапія: укладка, протокол, порядок складання манжет"
+      ],
+      "certificate_included": true,
+      "images": [
+        "images/courses/apparatus_massage_course.jpg"
+      ],
+      "missing_fields": [
+        "duration",
+        "start_date",
+        "access_period",
+        "teacher_confirmation",
+        "equipment_requirements",
+        "course_terms"
+      ]
+    }
+  ],
+  "gift_certificate": {
+    "name": "Подарунковий сертифікат GeraMedic",
+    "slug": "podarunkovyi-sertyfikat-geramedic-1000",
+    "type": "GIFT_CERTIFICATE",
+    "status": "NEEDS_REVIEW",
+    "price_uah": 1000,
+    "validity_months": 12,
+    "image": "images/gift/gift_bag_geramedic.jpg",
+    "missing_fields": [
+      "where_valid",
+      "partial_use_allowed",
+      "delivery_format",
+      "recipient_fields",
+      "certificate_terms"
+    ]
+  },
+  "confirmed_business_rules": {
+    "payment": "full_online_payment_only",
+    "payment_methods_planned": [
+      "WayForPay",
+      "monobank",
+      "Apple Pay",
+      "Google Pay",
+      "PayPal"
+    ],
+    "delivery_methods": [
+      "Нова пошта",
+      "самовивіз",
+      "кур’єр"
+    ],
+    "free_delivery_threshold_uah": 2000,
+    "catalog_managers": [
+      "OWNER",
+      "ADMIN"
+    ]
+  }
+}

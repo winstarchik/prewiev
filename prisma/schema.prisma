@@ -310,6 +310,10 @@ model Product {
   shortDescription    String?              @db.Text
   descriptionMarkdown String?              @db.Text
   usageMarkdown       String?              @db.Text
+  aroma               String?              @db.Text
+  seoTitle            String?              @db.Text
+  seoDescription      String?              @db.Text
+  volumeMl            Int?
   warnings            String[]
   activeIngredients   String[]
   tags                String[]

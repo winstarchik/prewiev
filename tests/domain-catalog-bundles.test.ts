@@ -18,7 +18,7 @@ describe("verified catalog publication boundary", () => {
     ["kompleks-omolodzhennia", [], 500_000, 400_000, 100_000],
     ["korektsiia-bez-retynolu", [], 430_000, 344_000, 86_000],
     ["reabilitatsiia", [], 340_000, 272_000, 68_000],
-    ["chysta-shkira", [7], 430_000, 344_000, 86_000],
+    ["chysta-shkira", [6], 430_000, 344_000, 86_000],
     ["chysta-shkira", [5], 430_000, 344_000, 86_000],
   ])("recalculates %s from exact confirmed components", (slug, selection, base, final, savings) => {
     expect(quoteVerifiedBundle(slug, selection, { allowNeedsReview: true })).toMatchObject({
@@ -33,9 +33,8 @@ describe("verified catalog publication boundary", () => {
     expect(() => quoteVerifiedBundle("chysta-shkira", [], { allowNeedsReview: true })).toThrow(
       "BUNDLE_OPTION_SELECTION_INVALID",
     );
-    expect(() => quoteVerifiedBundle("chysta-shkira", [5, 7], { allowNeedsReview: true })).toThrow(
+    expect(() => quoteVerifiedBundle("chysta-shkira", [5, 6], { allowNeedsReview: true })).toThrow(
       "BUNDLE_OPTION_SELECTION_INVALID",
     );
   });
 });
-

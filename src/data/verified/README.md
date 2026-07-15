@@ -1,16 +1,13 @@
 # Verified source data
 
-These JSON files are byte-for-byte copies of the owner-provided drafts in
-`GeraMedic_project_pack_v2.zip` (`data/products_draft.json` and
-`data/bundles_courses_draft.json`). They are evidence inputs, not public catalog
-content.
+`catalog_master_v4.json` is a byte-for-byte copy of the owner-provided v4
+catalog source. It is the sole source for confirmed product content and is not
+public catalog content.
 
 - All current records are `NEEDS_REVIEW` and must remain hidden from public
   catalog and checkout queries.
-- Do not edit these files to fill gaps. Record missing owner data in the root
-  `MISSING_DATA.md` and create a reviewed catalog revision through the admin
-  workflow when the data is confirmed.
+- Do not fill gaps by inference. SEO fields and product alt text were not
+  supplied in v4 and remain pending owner review.
 - Prices are represented as integer minor units (`price_minor`) in business
   logic. The duplicate UAH fields are retained solely because they are present
   in the source evidence.
-
