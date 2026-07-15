@@ -22,3 +22,20 @@ test("anonymous admin preview does not disclose draft cards", async ({ page }) =
   await expect(page.getByRole("heading", { name: "Доступ закрито" })).toBeVisible();
   await expect(page.locator(".admin-card")).toHaveCount(0);
 });
+
+test("catalog filters are URL-synced without exposing review records", async ({ page }) => {
+  await page.goto("/catalog");
+  await page.getByLabel("Пошук").fill("крем");
+  await page.getByLabel("Категорія").selectOption("cream");
+  await page.getByRole("button", { name: "Застосувати" }).click();
+  await expect(page).toHaveURL(/q=%D0%BA%D1%80%D0%B5%D0%BC/);
+  await expect(page).toHaveURL(/category=cream/);
+  await expect(page.getByText("Знайдено: 0")).toBeVisible();
+  await expect(page.locator(".admin-card")).toHaveCount(0);
+});
+
+test("unpublished product URL does not reveal evidence", async ({ page }) => {
+  await page.goto("/products/krem-spf-50-revitalizant");
+  await expect(page.getByRole("heading", { name: "Сторінка товару недоступна" })).toBeVisible();
+  await expect(page.getByText("SPF 50")).toHaveCount(0);
+});
