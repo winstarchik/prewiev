@@ -6,7 +6,7 @@ export const runtime = "nodejs";
 async function handle(request: Request) {
   if (!isServerConfigured()) {
     return Response.json(
-      { error: "AUTH_NOT_CONFIGURED" },
+      { message: "Сервіс тимчасово недоступний." },
       { status: 503, headers: { "Cache-Control": "no-store" } },
     );
   }

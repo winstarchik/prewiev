@@ -18,6 +18,20 @@ describe("RBAC", () => {
   });
 
   it("rejects a customer attempting an admin mutation", () => {
-    expect(() => requirePermission(["CUSTOMER"], "orders:write")).toThrow("FORBIDDEN");
+    const protectedPermissions = [
+      "catalog:write",
+      "catalog:publish",
+      "inventory:write",
+      "orders:read",
+      "orders:write",
+      "payments:refund",
+      "payments:configure",
+      "roles:write",
+    ] as const;
+
+    for (const permission of protectedPermissions) {
+      expect(hasPermission(["CUSTOMER"], permission)).toBe(false);
+      expect(() => requirePermission(["CUSTOMER"], permission)).toThrow("FORBIDDEN");
+    }
   });
 });

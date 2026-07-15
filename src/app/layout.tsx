@@ -4,7 +4,6 @@ import { connection } from "next/server";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  metadataBase: new URL(process.env.BETTER_AUTH_URL ?? "http://localhost:3000"),
   title: { default: "GeraMedic — професійний догляд", template: "%s · GeraMedic" },
   description: "Магазин професійного домашнього догляду GeraMedic.",
   robots: { index: false, follow: false },

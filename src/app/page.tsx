@@ -13,7 +13,7 @@ export default function Home() {
         {[["01","Очищення","М’який початок щоденного ритуалу"],["02","Активний догляд","Сироватки та флюїди"],["03","Креми","Підтримка і відновлення"],["04","Захист","Щоденний завершальний крок"]].map(([number,title,description]) => <Link className="category-card" href="/catalog" key={number}><span>{number}</span><h3>{title}</h3><p>{description}</p><b>Переглянути →</b></Link>)}
       </div></section>
       <section className="editorial"><div className="shell editorial-grid"><div className="editorial-art"><span>G</span></div><div><p className="eyebrow">Підхід GeraMedic</p><h2>Менше випадкових засобів. Більше системності.</h2><p>Ми готуємо каталог так, щоб ціни, склад наборів, рекомендації та обмеження були прозорими. Непідтверджені твердження не публікуються.</p><Link className="text-link" href="/sets">Дізнатися про комплекси →</Link></div></div></section>
-      <section className="section shell launch-panel"><p className="eyebrow">Каталог на перевірці</p><h2>Першими дізнайтеся про відкриття</h2><p>Поки команда уточнює об’єми, залишки та документи, оформлення замовлень вимкнено. Жодних production-платежів не підключено.</p><div className="status-pills"><span>8 позицій на перевірці</span><span>4 підтверджені набори</span><span>mock / sandbox only</span></div></section>
+      <section className="section shell launch-panel"><p className="eyebrow">Незабаром відкриття</p><h2>Першими дізнайтеся про запуск</h2><p>Ми завершуємо підготовку асортименту та умов замовлення. Доступні товари й способи оплати з’являться тут після відкриття магазину.</p></section>
     </main></PageShell>
   );
 }
